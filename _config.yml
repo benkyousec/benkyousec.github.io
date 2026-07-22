@@ -16,12 +16,11 @@ timezone: Asia/Kuala_Lumpur
 
 title: benkyou's blog # the main title
 
-tagline: Learning to hack # it will display as the subtitle
+tagline: I press buttons on the computer # it will display as the subtitle
 
 description: > # used by seo meta and the atom feed
   A cybersecurity blog focused on providing detailed capture the flag(CTF) writeups and infosec knowledge sharing.
-  This blog also serves as a self-reflection to document my learning journey in the infosec space.
-  Welcome to beginners and anyone passionate about security.
+  This blog is also a knowledge dump for stuff I've done and to document my learning progress.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -48,7 +47,6 @@ social:
     # - https://github.com/username # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    - https://www.linkedin.com/in/mcjhao
 
 # Site Verification Settings
 webmaster_verifications:
