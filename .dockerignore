@@ -1,0 +1,21 @@
+# Version control / editor metadata
+.git
+.github
+.devcontainer
+.vscode
+.idea
+
+# Build output and caches
+_site
+.jekyll-cache
+.jekyll-metadata
+.bundle
+vendor
+node_modules
+_sass/vendors
+assets/js/dist
+
+# Docker files are not needed inside the image
+Dockerfile
+docker-compose.yml
+.dockerignore

@@ -1,0 +1,32 @@
+services:
+  jekyll:
+    build: .
+    image: benkyou-blog:dev
+    container_name: benkyou-blog-jekyll
+    ports:
+      - "4000:4000" # Jekyll site
+      - "35729:35729" # LiveReload websocket
+    volumes:
+      - .:/srv/jekyll
+      # Persist installed gems so rebuilding the image is not required for
+      # every `docker compose up`. Remove with `docker compose down -v`.
+      - bundle:/usr/local/bundle
+    environment:
+      JEKYLL_ENV: development
+    # --force_polling makes live rebuilds reliable over bind mounts
+    # (macOS/Windows and most Linux Docker setups).
+    command:
+      - bundle
+      - exec
+      - jekyll
+      - serve
+      - --host=0.0.0.0
+      - --port=4000
+      - --livereload
+      - --force_polling
+      - --trace
+    tty: true
+    stdin_open: true
+
+volumes:
+  bundle:
