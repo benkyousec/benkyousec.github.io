@@ -19,9 +19,8 @@ title: benkyou's blog # the main title
 tagline: I press buttons on the computer # it will display as the subtitle
 
 description: > # used by seo meta and the atom feed
-  A cybersecurity blog focused on providing detailed capture the flag(CTF) writeups and infosec knowledge sharing.
-  This blog is also a knowledge dump for stuff I've done and to document my learning progress.
-
+  benkyou's corner on the web.
+  
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
 url: "https://benkyousec.github.io"
